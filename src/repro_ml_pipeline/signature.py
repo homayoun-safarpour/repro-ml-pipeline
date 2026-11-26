@@ -79,6 +79,7 @@ def write_signature(path: str | Path, digest: str, meta: dict[str, Any]) -> None
     Path(path).write_text(
         json.dumps({"signature": digest, "meta": meta}, indent=2) + "\n",
         encoding="utf-8",
+        newline="\n",
     )
 
 

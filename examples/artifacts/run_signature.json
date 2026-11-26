@@ -1,5 +1,5 @@
 {
-  "signature": "e5dd67abf427480e9e9c1ab02246d0235295ae523b5fcf4ea31e0f4243a8661f",
+  "signature": "fb84624399e35f880dee97ab9eb539bba8e5e139b1ab62cada3d74b102be9ed5",
   "meta": {
     "schema_version": 2,
     "data": {
@@ -10,11 +10,11 @@
     },
     "environment": {
       "lockfile": "uv.lock",
-      "lock_sha256": "2354c7dbc6fe1977e2c591b2a9c696ceadb315c88c8f8608be2b8327e6ff98f7",
+      "lock_sha256": "a043f2937cf307295c12a177c350f6ec3a1feb69e55326be7a0f458cbb4e6cdc",
       "python_requires": ">=3.10,<3.13"
     },
     "code": {
-      "revision": "sha256:eafc1a27e8bec45788d07b5a9d583bc0398856ef578958eaccbc627c08d702ca"
+      "revision": "sha256:f133d332c5fa77f33241d8a237c548e3b472cdc55d170761626d33ef890eb516"
     },
     "params": {
       "C": 1.0,

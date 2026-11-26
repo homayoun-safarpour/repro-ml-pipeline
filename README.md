@@ -18,7 +18,7 @@ uv run repro-ml verify-signature --pin examples/bad_pin.json
 
 ```text
 verdict: SIGNATURE_MISMATCH
-  expected=0000000000000000... actual=e5dd67abf427480e...
+  expected=0000000000000000... actual=fb84624399e35f88...
 ```
 
 That command exits 2, because `examples/bad_pin.json` holds a zeroed signature. A pin written by your own `repro-ml train` run exits 0 (see [How it works](#how-it-works)).
