@@ -71,7 +71,7 @@ uv run repro-ml predict \
 Output of the three commands (the run ID differs on each run, and MLflow writes its own log lines to stderr):
 
 ```text
-run_id=fa64df3fc6f340f68912f13b11c402c8 accuracy=0.9860 f1=0.9889 signature=e5dd67abf427480e...
+run_id=fa64df3fc6f340f68912f13b11c402c8 accuracy=0.9860 f1=0.9889 signature=fb84624399e35f88...
 verdict: PASS
 {"prediction": 0, "model_uri": "models:/repro-ml-classifier@champion"}
 ```
